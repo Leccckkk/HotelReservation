@@ -1,0 +1,63 @@
+[2026-06-18 14:23:39] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-18 14:24:00] Admin: admin (ID 1) | Action: CLEAR_LOGS | Details: Cleared admin logs
+[2026-06-18 14:24:39] Admin: admin (ID 1) | Action: DELETE_USER | Details: Deleted user ID 3
+[2026-06-18 14:24:41] Admin: admin (ID 1) | Action: DELETE_USER | Details: Deleted user ID 4
+[2026-06-18 14:24:41] Admin: admin (ID 1) | Action: DELETE_USER | Details: Deleted user ID 5
+[2026-06-18 14:24:42] Admin: admin (ID 1) | Action: DELETE_USER | Details: Deleted user ID 6
+[2026-06-18 14:24:43] Admin: admin (ID 1) | Action: DELETE_USER | Details: Deleted user ID 7
+[2026-06-18 14:24:43] Admin: admin (ID 1) | Action: DELETE_USER | Details: Deleted user ID 8
+[2026-06-18 14:24:43] Admin: admin (ID 1) | Action: DELETE_USER | Details: Deleted user ID 9
+[2026-06-18 14:24:49] Admin: admin (ID 1) | Action: DELETE_USER | Details: Deleted user ID 10
+[2026-06-18 14:24:52] Admin: admin (ID 1) | Action: DELETE_USER | Details: Deleted user ID 2
+[2026-06-21 18:34:44] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-21 18:34:48] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-22 06:44:57] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-22 07:26:58] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-22 08:33:37] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-22 08:34:05] Admin: admin (ID 1) | Action: VERIFY_PAYMENT | Details: Verified payment for booking ID 9
+[2026-06-22 08:34:10] Admin: admin (ID 1) | Action: VERIFY_PAYMENT | Details: Verified payment for booking ID 9
+[2026-06-22 08:34:11] Admin: admin (ID 1) | Action: VERIFY_PAYMENT | Details: Verified payment for booking ID 9
+[2026-06-22 08:34:17] Admin: admin (ID 1) | Action: CHECKIN | Details: Checked in booking ID 9
+[2026-06-22 09:36:31] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-22 10:05:35] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-22 10:05:58] Admin: admin (ID 1) | Action: CANCEL | Details: Cancelled booking ID 9
+[2026-06-22 10:09:29] Admin: System (ID 0) | Action: SUPPORT_MESSAGE | Details: Support message sent by Danil Crisostomo (danil@gmail.com)
+[2026-06-22 10:22:46] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-22 10:23:17] Admin: admin (ID 1) | Action: VERIFY_PAYMENT | Details: Verified payment for booking ID 10
+[2026-06-22 10:27:00] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-22 10:27:00] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-22 10:33:50] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-22 10:46:51] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-22 10:54:09] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-22 11:04:45] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-22 11:06:52] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-23 08:51:18] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-23 09:54:42] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-23 09:57:05] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-23 10:26:04] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-23 10:32:45] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-23 10:33:01] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-23 13:48:43] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-23 13:51:52] Admin: Violet (ID 16) | Action: REQUEST_CANCEL | Details: Guest requested cancellation for booking ID 12 (paid)
+[2026-06-23 14:48:11] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-23 14:48:45] Admin: admin (ID 1) | Action: ADD_ROOM | Details: Added room 1000 (Sing;e)
+[2026-06-23 14:49:02] Admin: admin (ID 1) | Action: DELETE_ROOM | Details: Deleted room ID 16
+[2026-06-23 15:51:31] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-23 15:51:46] Admin: admin (ID 1) | Action: ADD_ROOM | Details: Added room 1000 (Sing;e)
+[2026-06-23 16:05:09] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-23 16:05:56] Admin: admin (ID 1) | Action: APPROVE_CANCEL | Details: Approved cancellation request for booking ID 12
+[2026-06-23 16:16:07] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-23 16:38:49] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-23 16:48:15] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-23 16:50:00] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-24 01:24:27] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-24 01:47:36] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-24 01:53:18] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-24 02:02:03] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-24 02:13:20] Admin: dcrsstm (ID 502) | Action: CANCEL_BOOKING | Details: Guest cancelled unpaid booking ID 502 directly
+[2026-06-24 02:13:47] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-24 02:16:09] Admin: dcrsstm (ID 502) | Action: REQUEST_CANCEL | Details: Guest requested cancellation for booking ID 503
+[2026-06-24 02:16:53] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-24 02:17:04] Admin: admin (ID 1) | Action: APPROVE_BOOKING | Details: Approved cash booking ID 501
+[2026-06-24 02:23:37] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in
+[2026-06-24 02:27:27] Admin: admin (ID 1) | Action: LOGIN | Details: Admin logged in

@@ -1,0 +1,616 @@
+----- 2026-06-18 14:25:40 -----
+To: mendoza.alecrupert@ue.edu.ph
+Subject: Welcome to Our Hotel
+Message: Hi Alec Mendoza,<br><br>Thank you for registering at our hotel.<br>Your username is: <b>Alec</b><br><br>You can now browse rooms and make a reservation.<br><br>- Hotel Reservation Team
+
+----- 2026-06-18 14:32:38 -----
+To: mendoza.alecrupert@ue.edu.ph
+Subject: Password Reset Request
+Message: Hi Alec Mendoza,<br><br>Click the link below to reset your password:<br><a href='http://localhost/hotel_reservation/ResetPassword.php?token=a1903e7d007935d77fa5b2857c187e52'>http://localhost/hotel_reservation/ResetPassword.php?token=a1903e7d007935d77fa5b2857c187e52</a><br><br>If you did not request this, please ignore.<br><br>- Hotel Reservation Team
+
+----- 2026-06-18 15:00:07 -----
+To: mendoza.alecrupert@ue.edu.ph
+Subject: Your Verification Code
+Message: Hi Alec,<br><br>Your one-time verification code is: <b style='font-size: 24px;'>966093</b><br><br>This code will expire in 10 minutes.<br><br>If you did not request this, please ignore this email.<br><br>- Hotel Reservation Team
+
+----- 2026-06-18 15:01:43 -----
+To: mendoza.alecrupert@ue.edu.ph
+Subject: Welcome to Our Hotel
+Message: Hi Alec,<br><br>Thank you for registering at our hotel.<br>Your username is: <b>Pogi</b><br><br>You can now browse rooms and make a reservation.<br><br>- Hotel Reservation Team
+
+----- 2026-06-21 17:26:32 -----
+To: la@gmail.com
+Subject: Your Verification Code
+Message: Hi Lyra Ashley,<br><br>Your one-time verification code is: <b style='font-size: 24px;'>821551</b><br><br>This code will expire in 10 minutes.<br><br>If you did not request this, please ignore this email.<br><br>- Hotel Reservation Team
+
+----- 2026-06-21 17:27:32 -----
+To: halea0510@gmail.com
+Subject: Your Verification Code
+Message: Hi Lyra Ashley,<br><br>Your one-time verification code is: <b style='font-size: 24px;'>983690</b><br><br>This code will expire in 10 minutes.<br><br>If you did not request this, please ignore this email.<br><br>- Hotel Reservation Team
+
+----- 2026-06-21 17:28:17 -----
+To: halea0510@gmail.com
+Subject: Welcome to Our Hotel
+Message: Hi Lyra Ashley,<br><br>Thank you for registering at our hotel.<br>Your username is: <b>Ash</b><br><br>You can now browse rooms and make a reservation.<br><br>- Hotel Reservation Team
+
+----- 2026-06-22 06:46:44 -----
+To: halea0510@gmail.com
+Subject: Your Verification Code
+Message: Hi Dan Dan,<br><br>Your one-time verification code is: <b style='font-size: 24px;'>898534</b><br><br>This code will expire in 10 minutes.<br><br>If you did not request this, please ignore this email.<br><br>- Hotel Reservation Team
+
+----- 2026-06-22 06:47:34 -----
+To: halea0510@gmail.com
+Subject: Welcome to Our Hotel
+Message: Hi Dan Dan,<br><br>Thank you for registering at our hotel.<br>Your username is: <b>Dan</b><br><br>You can now browse rooms and make a reservation.<br><br>- Hotel Reservation Team
+
+----- 2026-06-22 07:22:11 -----
+To: halea0510@gmail.com
+Subject: Your Verification Code - Grand Reserve
+Message: Hi Lyra Ashley,<br><br>Your one-time verification code is: <b style='font-size:24px;'>873106</b><br><br>This code expires in 10 minutes.<br><br>If you did not request this, ignore this email.<br><br>- Grand Reserve Team
+
+----- 2026-06-22 07:24:13 -----
+To: halea0510@gmail.com
+Subject: Welcome to Grand Reserve
+Message: Hi Lyra Ashley,<br><br>Thank you for registering. Your username is: <b>Ash</b><br><br>You can now browse rooms and make a reservation.<br><br>- Grand Reserve Team
+
+----- 2026-06-22 07:25:00 -----
+To: halea0510@gmail.com
+Subject: Booking Confirmation - Grand Reserve
+Message: Hi Lyra Ashley,<br><br>Your booking has been received and is pending approval.<br><br>Room Number: 101<br>Room Type: Single<br>Check-in: 2026-06-22<br>Check-out: 2026-06-26<br><br>Thank you for choosing Grand Reserve.<br><br>- Grand Reserve Team
+
+----- 2026-06-22 08:11:30 -----
+To: crisostomo.danillechristian@ue.edu.ph
+Subject: Your Verification Code - Grand Reserve
+Message: Hi Danil Crisostomo,<br><br>Your one-time verification code is: <b style='font-size:24px;'>608462</b><br><br>This code expires in 10 minutes.<br><br>If you did not request this, ignore this email.<br><br>- Grand Reserve Team
+
+----- 2026-06-22 08:13:49 -----
+To: crisostomo.danillechristian@ue.edu.ph
+Subject: Your Verification Code - Grand Reserve
+Message: Hi Danil Crisostomo,<br><br>Your one-time verification code is: <b style='font-size:24px;'>122037</b><br><br>This code expires in 10 minutes.<br><br>If you did not request this, ignore this email.<br><br>- Grand Reserve Team
+
+----- 2026-06-22 08:23:58 -----
+To: crisostomo.danillechristian@ue.edu.ph
+Subject: Your Verification Code - Grand Reserve
+Message: Hi Danil Crisostomo,<br><br>Your one-time verification code is: <b style='font-size:24px;'>793846</b><br><br>This code expires in 10 minutes.<br><br>If you did not request this, ignore this email.<br><br>- Grand Reserve Team
+
+----- 2026-06-22 08:24:14 -----
+To: crisostomo.danillechristian@ue.edu.ph
+Subject: Welcome to Grand Reserve
+Message: Hi Danil Crisostomo,<br><br>Thank you for registering. Your username is: <b>dcrsstm</b><br><br>You can now browse rooms and make a reservation.<br><br>- Grand Reserve Team
+
+----- 2026-06-22 08:26:08 -----
+To: crisostomo.danillechristian@ue.edu.ph
+Subject: Booking Confirmation - Grand Reserve
+Message: Hi Danil Crisostomo,<br><br>Your booking has been received and is pending approval.<br><br>Room Number: 102<br>Room Type: Single<br>Check-in: 2026-06-22<br>Check-out: 2026-06-23<br><br>Thank you for choosing Grand Reserve.<br><br>- Grand Reserve Team
+
+----- 2026-06-22 08:34:17 -----
+To: crisostomo.danillechristian@ue.edu.ph
+Subject: Booking Status Update - Grand Reserve
+Message: Hi Danil Crisostomo,<br><br>Your booking for Room 102 is now: <b>checked-in</b>.<br><br>- Grand Reserve Team
+
+----- 2026-06-22 10:05:58 -----
+To: crisostomo.danillechristian@ue.edu.ph
+Subject: Booking Status Update - Grand Reserve
+Message: Hi Danil Crisostomo,<br><br>Your booking for Room 102 is now: <b>cancelled</b>.<br><br>- Grand Reserve Team
+
+----- 2026-06-22 10:14:59 -----
+To: crisostomo.danillechristian@ue.edu.ph
+Subject: Booking Confirmation - Grand Reserve
+Message: Hi Danil Crisostomo,<br><br>Your booking has been received and is pending approval.<br><br>Room Number: 305<br>Room Type: Executive<br>Check-in: 2026-11-06<br>Check-out: 2026-11-08<br><br>Thank you for choosing Grand Reserve.<br><br>- Grand Reserve Team
+
+----- 2026-06-22 11:04:34 -----
+To: crisostomo.danillechristian@ue.edu.ph
+Subject: Booking Confirmation - Grand Reserve
+Message: Hi Danil Crisostomo,<br><br>Your booking has been received and is pending approval.<br><br>Room Number: 102<br>Room Type: Single<br>Check-in: 2026-06-24<br>Check-out: 2026-06-25<br><br>Thank you for choosing Grand Reserve.<br><br>- Grand Reserve Team
+
+----- 2026-06-23 07:19:10 -----
+To: mendoza.alecrupert@ue.edu.ph
+Subject: Password Reset Code - Grand Reserve
+Message: Hi Alec Mendoza,<br><br>Your password reset verification code is:<br><br><div style='font-size: 32px; font-weight: bold; letter-spacing: 8px; 
+                  background: #f5f5f5; padding: 20px; text-align: center; 
+                  border-radius: 8px; margin: 20px 0;'>451123</div>This code will expire in 10 minutes.<br><br>If you did not request this, ignore this email.<br><br>- Grand Reserve Team
+
+----- 2026-06-23 07:19:44 -----
+To: mendoza.alecrupert@ue.edu.ph
+Subject: Password Reset Code - Grand Reserve
+Message: Hi Alec Mendoza,<br><br>Your password reset verification code is:<br><br><div style='font-size: 32px; font-weight: bold; letter-spacing: 8px; 
+                  background: #f5f5f5; padding: 20px; text-align: center; 
+                  border-radius: 8px; margin: 20px 0;'>638798</div>This code will expire in 10 minutes.<br><br>If you did not request this, ignore this email.<br><br>- Grand Reserve Team
+
+----- 2026-06-23 09:40:39 -----
+To: crisostomo.danillechristian@ue.edu.ph
+Subject: Password Reset Code - Grand Reserve
+Message: Hi Danil Crisostomo,<br><br>Your password reset verification code is:<br><br><div style='font-size: 32px; font-weight: bold; letter-spacing: 8px; 
+                  background: #f5f5f5; padding: 20px; text-align: center; 
+                  border-radius: 8px; margin: 20px 0;'>027565</div>This code will expire in 10 minutes.<br><br>If you did not request this, ignore this email.<br><br>- Grand Reserve Team
+
+----- 2026-06-23 09:48:01 -----
+To: crisostomo.danillechristian@ue.edu.ph
+Subject: Password Reset Code - Grand Reserve
+Message: Hi Danil Crisostomo,<br><br>Your password reset verification code is:<br><br><div style='font-size: 32px; font-weight: bold; letter-spacing: 8px; 
+                  background: #f5f5f5; padding: 20px; text-align: center; 
+                  border-radius: 8px; margin: 20px 0;'>084158</div>This code will expire in 10 minutes.<br><br>If you did not request this, ignore this email.<br><br>- Grand Reserve Team
+
+----- 2026-06-23 09:51:37 -----
+To: crisostomo.danillechristian@ue.edu.ph
+Subject: Password Reset Code - Grand Reserve
+Message: Hi Danil Crisostomo,<br><br>Your password reset verification code is:<br><br><div style='font-size: 32px; font-weight: bold; letter-spacing: 8px; 
+                  background: #f5f5f5; padding: 20px; text-align: center; 
+                  border-radius: 8px; margin: 20px 0;'>871086</div>This code will expire in 10 minutes.<br><br>If you did not request this, ignore this email.<br><br>- Grand Reserve Team
+
+----- 2026-06-23 09:54:01 -----
+To: crisostomo.danillechristian@ue.edu.ph
+Subject: Password Reset Code - Grand Reserve
+Message: Hi Danil Crisostomo,<br><br>Your password reset verification code is:<br><br><div style='font-size: 32px; font-weight: bold; letter-spacing: 8px; 
+                  background: #f5f5f5; padding: 20px; text-align: center; 
+                  border-radius: 8px; margin: 20px 0;'>627721</div>This code will expire in 10 minutes.<br><br>If you did not request this, ignore this email.<br><br>- Grand Reserve Team
+
+----- 2026-06-23 10:14:42 -----
+To: crisostomo.danillechristian@ue.edu.ph
+Subject: Password Reset Code - Grand Reserve
+Message: Hi Danil Crisostomo,<br><br>Your password reset verification code is:<br><br><div style='font-size: 32px; font-weight: bold; letter-spacing: 8px; 
+                  background: #f5f5f5; padding: 20px; text-align: center; 
+                  border-radius: 8px; margin: 20px 0;'>239999</div>This code will expire in 10 minutes.<br><br>If you did not request this, ignore this email.<br><br>- Grand Reserve Team
+
+----- 2026-06-23 10:16:57 -----
+To: crisostomo.danillechristian@ue.edu.ph
+Subject: Password Reset Code - Grand Reserve
+Message: Hi Danil Crisostomo,<br><br>Your password reset verification code is:<br><br><div style='font-size: 32px; font-weight: bold; letter-spacing: 8px; 
+                  background: #f5f5f5; padding: 20px; text-align: center; 
+                  border-radius: 8px; margin: 20px 0;'>454786</div>This code will expire in 10 minutes.<br><br>If you did not request this, ignore this email.<br><br>- Grand Reserve Team
+
+----- 2026-06-23 10:32:27 -----
+To: crisostomo.danillechristian@ue.edu.ph
+Subject: Booking Confirmation - Grand Reserve
+Message: Hi Danil Crisostomo,<br><br>Your booking has been received and is pending approval.<br><br>Room Number: 103<br>Room Type: Single<br>Check-in: 2026-06-25<br>Check-out: 2026-06-26<br><br>Thank you for choosing Grand Reserve.<br><br>- Grand Reserve Team
+
+----- 2026-06-23 13:50:10 -----
+To: halea0510@gmail.com
+Subject: Your Verification Code - Grand Reserve
+Message: Hi Violet,<br><br>Your one-time verification code is: <b style='font-size:24px;'>711609</b><br><br>This code expires in 10 minutes.<br><br>If you did not request this, ignore this email.<br><br>- Grand Reserve Team
+
+----- 2026-06-23 13:50:55 -----
+To: halea0510@gmail.com
+Subject: Welcome to Grand Reserve
+Message: Hi Violet,<br><br>Thank you for registering. Your username is: <b>Violet</b><br><br>You can now browse rooms and make a reservation.<br><br>- Grand Reserve Team
+
+----- 2026-06-23 13:51:40 -----
+To: halea0510@gmail.com
+Subject: Booking Confirmation - Grand Reserve
+Message: Hi Violet,<br><br>Your booking has been received and is pending approval.<br><br>Room Number: 103<br>Room Type: Single<br>Check-in: 2026-06-23<br>Check-out: 2026-06-25<br><br>Thank you for choosing Grand Reserve.<br><br>- Grand Reserve Team
+
+----- 2026-06-23 15:35:22 -----
+To: halea0510@gmail.com
+Subject: Booking Confirmation - Grand Reserve
+Message: Hi Violet,<br><br>Your booking has been received and is pending approval.<br><br>Room Number: 101<br>Room Type: Single<br>Check-in: 2026-06-23<br>Check-out: 2026-06-25<br><br>Thank you for choosing Grand Reserve.<br><br>- Grand Reserve Team
+
+----- 2026-06-23 15:54:49 -----
+To: halea0510@gmail.com
+Subject: Booking Confirmation - Grand Reserve
+Message: Hi Violet,<br><br>Your booking has been received and is pending approval.<br><br>Room Number: 1000<br>Room Type: Sing;e<br>Check-in: 2026-06-23<br>Check-out: 2026-06-25<br><br>Thank you for choosing Grand Reserve.<br><br>- Grand Reserve Team
+
+----- 2026-06-23 16:05:56 -----
+To: halea0510@gmail.com
+Subject: Booking Status Update - Grand Reserve
+Message: Hi Violet,<br><br>Your booking for Room 103 is now: <b>cancelled (approved)</b>.<br><br>- Grand Reserve Team
+
+----- 2026-06-24 01:58:25 -----
+To: crisostomo.danillechristian@ue.edu.ph
+Subject: Your Verification Code - Grand Reserve
+Message: Hi Danille Crisostomo,<br><br>Your one-time verification code is: <b style='font-size:24px;'>623624</b><br><br>This code expires in 10 minutes.<br><br>If you did not request this, ignore this email.<br><br>- Grand Reserve Team
+
+----- 2026-06-24 01:58:29 -----
+To: crisostomo.danillechristian@ue.edu.ph
+Subject: Your Verification Code - Grand Reserve
+Message: Hi Danille Crisostomo,<br><br>Your one-time verification code is: <b style='font-size:24px;'>362154</b><br><br>This code expires in 10 minutes.<br><br>If you did not request this, ignore this email.<br><br>- Grand Reserve Team
+
+----- 2026-06-24 01:58:55 -----
+To: crisostomo.danillechristian@ue.edu.ph
+Subject: Welcome to Grand Reserve
+Message: Hi Danille Crisostomo,<br><br>Thank you for registering. Your username is: <b>dcrsstm</b><br><br>You can now browse rooms and make a reservation.<br><br>- Grand Reserve Team
+
+----- 2026-06-24 02:12:21 -----
+To: crisostomo.danillechristian@ue.edu.ph
+Subject: Booking Confirmation - Grand Reserve
+Message: 
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <meta charset='utf-8'>
+            <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+            <title>Booking Confirmation - Grand Reserve</title>
+            <style>
+                body {
+                    margin: 0;
+                    padding: 0;
+                    background-color: #f4f7f6;
+                    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+                    color: #2c3e50;
+                    -webkit-font-smoothing: antialiased;
+                }
+                .email-container {
+                    max-width: 600px;
+                    margin: 40px auto;
+                    background: #ffffff;
+                    border-radius: 12px;
+                    overflow: hidden;
+                    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+                    border: 1px solid #e2e8f0;
+                }
+                .email-header {
+                    background: #1b4332;
+                    padding: 30px 40px;
+                    text-align: center;
+                }
+                .email-header h1 {
+                    color: #ffffff;
+                    margin: 0;
+                    font-size: 24px;
+                    font-weight: 600;
+                    letter-spacing: 2px;
+                }
+                .email-body {
+                    padding: 40px;
+                    line-height: 1.6;
+                    font-size: 15px;
+                }
+                .email-footer {
+                    background: #f8fafc;
+                    padding: 24px 40px;
+                    text-align: center;
+                    border-top: 1px solid #edf2f7;
+                    font-size: 12px;
+                    color: #718096;
+                    line-height: 1.5;
+                }
+                .btn {
+                    display: inline-block;
+                    padding: 12px 24px;
+                    background-color: #2d6a4f;
+                    color: #ffffff !important;
+                    text-decoration: none;
+                    border-radius: 6px;
+                    font-weight: 600;
+                    margin-top: 20px;
+                }
+                .highlight-box {
+                    background: #f8fafc;
+                    border-left: 4px solid #2d6a4f;
+                    padding: 20px;
+                    border-radius: 0 8px 8px 0;
+                    margin: 20px 0;
+                }
+                .highlight-box strong {
+                    color: #1b4332;
+                    display: block;
+                    margin-bottom: 12px;
+                    font-size: 16px;
+                }
+                .info-table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                .info-table td {
+                    padding: 8px 0;
+                    border-bottom: 1px solid #edf2f7;
+                    font-size: 14px;
+                }
+                .info-table tr:last-child td {
+                    border-bottom: none;
+                }
+                .info-table td.label {
+                    font-weight: 600;
+                    color: #718096;
+                    width: 35%;
+                }
+                .info-table td.value {
+                    color: #1a202c;
+                    font-weight: 500;
+                }
+                .otp-code {
+                    font-size: 32px;
+                    font-weight: bold;
+                    letter-spacing: 6px;
+                    color: #1b4332;
+                    text-align: center;
+                    background: #f0fdf4;
+                    border: 1.5px dashed #52b788;
+                    padding: 16px;
+                    border-radius: 8px;
+                    margin: 24px 0;
+                }
+                .greeting {
+                    font-size: 18px;
+                    font-weight: 600;
+                    margin-bottom: 20px;
+                    color: #1a202c;
+                }
+            </style>
+        </head>
+        <body>
+            <div class='email-container'>
+                <div class='email-header'>
+                    <h1>GRAND RESERVE</h1>
+                </div>
+                <div class='email-body'>
+                    <div class='greeting'>Dear Danille Crisostomo,</div><p>We have successfully received your suite reservation request. Your booking is currently being processed and is awaiting admin approval.</p><div class='highlight-box'><strong>Reservation Information</strong><table class='info-table'><tr><td class='label'>Room Number</td><td class='value'>201</td></tr><tr><td class='label'>Room Type</td><td class='value'>Suite</td></tr><tr><td class='label'>Check-in Date</td><td class='value'>June 26, 2026</td></tr><tr><td class='label'>Check-out Date</td><td class='value'>June 27, 2026</td></tr></table></div><p>We will notify you immediately via email once our reservation desk verifies your payment details or identification proofs.</p><p>If you have any queries regarding this booking, please reference your room number when contacting support.</p><p>Best regards,<br><strong>Grand Reserve Front Office</strong></p>
+                </div>
+                <div class='email-footer'>
+                    &copy; 2026 Grand Reserve Luxury Hotel. All rights reserved.<br>
+                    Need assistance? Contact our 24/7 support desk at <a href='mailto:support@grandreserve.com' style='color:#2d6a4f; text-decoration:none;'>support@grandreserve.com</a>.
+                </div>
+            </div>
+        </body>
+        </html>
+        
+
+----- 2026-06-24 02:12:47 -----
+To: crisostomo.danillechristian@ue.edu.ph
+Subject: Booking Confirmation - Grand Reserve
+Message: 
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <meta charset='utf-8'>
+            <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+            <title>Booking Confirmation - Grand Reserve</title>
+            <style>
+                body {
+                    margin: 0;
+                    padding: 0;
+                    background-color: #f4f7f6;
+                    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+                    color: #2c3e50;
+                    -webkit-font-smoothing: antialiased;
+                }
+                .email-container {
+                    max-width: 600px;
+                    margin: 40px auto;
+                    background: #ffffff;
+                    border-radius: 12px;
+                    overflow: hidden;
+                    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+                    border: 1px solid #e2e8f0;
+                }
+                .email-header {
+                    background: #1b4332;
+                    padding: 30px 40px;
+                    text-align: center;
+                }
+                .email-header h1 {
+                    color: #ffffff;
+                    margin: 0;
+                    font-size: 24px;
+                    font-weight: 600;
+                    letter-spacing: 2px;
+                }
+                .email-body {
+                    padding: 40px;
+                    line-height: 1.6;
+                    font-size: 15px;
+                }
+                .email-footer {
+                    background: #f8fafc;
+                    padding: 24px 40px;
+                    text-align: center;
+                    border-top: 1px solid #edf2f7;
+                    font-size: 12px;
+                    color: #718096;
+                    line-height: 1.5;
+                }
+                .btn {
+                    display: inline-block;
+                    padding: 12px 24px;
+                    background-color: #2d6a4f;
+                    color: #ffffff !important;
+                    text-decoration: none;
+                    border-radius: 6px;
+                    font-weight: 600;
+                    margin-top: 20px;
+                }
+                .highlight-box {
+                    background: #f8fafc;
+                    border-left: 4px solid #2d6a4f;
+                    padding: 20px;
+                    border-radius: 0 8px 8px 0;
+                    margin: 20px 0;
+                }
+                .highlight-box strong {
+                    color: #1b4332;
+                    display: block;
+                    margin-bottom: 12px;
+                    font-size: 16px;
+                }
+                .info-table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                .info-table td {
+                    padding: 8px 0;
+                    border-bottom: 1px solid #edf2f7;
+                    font-size: 14px;
+                }
+                .info-table tr:last-child td {
+                    border-bottom: none;
+                }
+                .info-table td.label {
+                    font-weight: 600;
+                    color: #718096;
+                    width: 35%;
+                }
+                .info-table td.value {
+                    color: #1a202c;
+                    font-weight: 500;
+                }
+                .otp-code {
+                    font-size: 32px;
+                    font-weight: bold;
+                    letter-spacing: 6px;
+                    color: #1b4332;
+                    text-align: center;
+                    background: #f0fdf4;
+                    border: 1.5px dashed #52b788;
+                    padding: 16px;
+                    border-radius: 8px;
+                    margin: 24px 0;
+                }
+                .greeting {
+                    font-size: 18px;
+                    font-weight: 600;
+                    margin-bottom: 20px;
+                    color: #1a202c;
+                }
+            </style>
+        </head>
+        <body>
+            <div class='email-container'>
+                <div class='email-header'>
+                    <h1>GRAND RESERVE</h1>
+                </div>
+                <div class='email-body'>
+                    <div class='greeting'>Dear Danille Crisostomo,</div><p>We have successfully received your suite reservation request. Your booking is currently being processed and is awaiting admin approval.</p><div class='highlight-box'><strong>Reservation Information</strong><table class='info-table'><tr><td class='label'>Room Number</td><td class='value'>201</td></tr><tr><td class='label'>Room Type</td><td class='value'>Suite</td></tr><tr><td class='label'>Check-in Date</td><td class='value'>August 19, 2026</td></tr><tr><td class='label'>Check-out Date</td><td class='value'>August 20, 2026</td></tr></table></div><p>We will notify you immediately via email once our reservation desk verifies your payment details or identification proofs.</p><p>If you have any queries regarding this booking, please reference your room number when contacting support.</p><p>Best regards,<br><strong>Grand Reserve Front Office</strong></p>
+                </div>
+                <div class='email-footer'>
+                    &copy; 2026 Grand Reserve Luxury Hotel. All rights reserved.<br>
+                    Need assistance? Contact our 24/7 support desk at <a href='mailto:support@grandreserve.com' style='color:#2d6a4f; text-decoration:none;'>support@grandreserve.com</a>.
+                </div>
+            </div>
+        </body>
+        </html>
+        
+
+----- 2026-06-24 02:16:03 -----
+To: crisostomo.danillechristian@ue.edu.ph
+Subject: Booking Confirmation - Grand Reserve
+Message: 
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <meta charset='utf-8'>
+            <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+            <title>Booking Confirmation - Grand Reserve</title>
+            <style>
+                body {
+                    margin: 0;
+                    padding: 0;
+                    background-color: #f4f7f6;
+                    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+                    color: #2c3e50;
+                    -webkit-font-smoothing: antialiased;
+                }
+                .email-container {
+                    max-width: 600px;
+                    margin: 40px auto;
+                    background: #ffffff;
+                    border-radius: 12px;
+                    overflow: hidden;
+                    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+                    border: 1px solid #e2e8f0;
+                }
+                .email-header {
+                    background: #1b4332;
+                    padding: 30px 40px;
+                    text-align: center;
+                }
+                .email-header h1 {
+                    color: #ffffff;
+                    margin: 0;
+                    font-size: 24px;
+                    font-weight: 600;
+                    letter-spacing: 2px;
+                }
+                .email-body {
+                    padding: 40px;
+                    line-height: 1.6;
+                    font-size: 15px;
+                }
+                .email-footer {
+                    background: #f8fafc;
+                    padding: 24px 40px;
+                    text-align: center;
+                    border-top: 1px solid #edf2f7;
+                    font-size: 12px;
+                    color: #718096;
+                    line-height: 1.5;
+                }
+                .btn {
+                    display: inline-block;
+                    padding: 12px 24px;
+                    background-color: #2d6a4f;
+                    color: #ffffff !important;
+                    text-decoration: none;
+                    border-radius: 6px;
+                    font-weight: 600;
+                    margin-top: 20px;
+                }
+                .highlight-box {
+                    background: #f8fafc;
+                    border-left: 4px solid #2d6a4f;
+                    padding: 20px;
+                    border-radius: 0 8px 8px 0;
+                    margin: 20px 0;
+                }
+                .highlight-box strong {
+                    color: #1b4332;
+                    display: block;
+                    margin-bottom: 12px;
+                    font-size: 16px;
+                }
+                .info-table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                .info-table td {
+                    padding: 8px 0;
+                    border-bottom: 1px solid #edf2f7;
+                    font-size: 14px;
+                }
+                .info-table tr:last-child td {
+                    border-bottom: none;
+                }
+                .info-table td.label {
+                    font-weight: 600;
+                    color: #718096;
+                    width: 35%;
+                }
+                .info-table td.value {
+                    color: #1a202c;
+                    font-weight: 500;
+                }
+                .otp-code {
+                    font-size: 32px;
+                    font-weight: bold;
+                    letter-spacing: 6px;
+                    color: #1b4332;
+                    text-align: center;
+                    background: #f0fdf4;
+                    border: 1.5px dashed #52b788;
+                    padding: 16px;
+                    border-radius: 8px;
+                    margin: 24px 0;
+                }
+                .greeting {
+                    font-size: 18px;
+                    font-weight: 600;
+                    margin-bottom: 20px;
+                    color: #1a202c;
+                }
+            </style>
+        </head>
+        <body>
+            <div class='email-container'>
+                <div class='email-header'>
+                    <h1>GRAND RESERVE</h1>
+                </div>
+                <div class='email-body'>
+                    <div class='greeting'>Dear Danille Crisostomo,</div><p>We have successfully received your suite reservation request. Your booking is currently being processed and is awaiting admin approval.</p><div class='highlight-box'><strong>Reservation Information</strong><table class='info-table'><tr><td class='label'>Room Number</td><td class='value'>101</td></tr><tr><td class='label'>Room Type</td><td class='value'>Single</td></tr><tr><td class='label'>Check-in Date</td><td class='value'>February 12, 2027</td></tr><tr><td class='label'>Check-out Date</td><td class='value'>February 13, 2027</td></tr></table></div><p>We will notify you immediately via email once our reservation desk verifies your payment details or identification proofs.</p><p>If you have any queries regarding this booking, please reference your room number when contacting support.</p><p>Best regards,<br><strong>Grand Reserve Front Office</strong></p>
+                </div>
+                <div class='email-footer'>
+                    &copy; 2026 Grand Reserve Luxury Hotel. All rights reserved.<br>
+                    Need assistance? Contact our 24/7 support desk at <a href='mailto:support@grandreserve.com' style='color:#2d6a4f; text-decoration:none;'>support@grandreserve.com</a>.
+                </div>
+            </div>
+        </body>
+        </html>
+        
+
